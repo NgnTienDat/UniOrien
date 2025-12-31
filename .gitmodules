@@ -1,0 +1,9 @@
+[submodule "uniorien-backend"]
+	path = uniorien-backend
+	url = https://github.com/NgnTienDat/uniorien-backend.git
+[submodule "uniorien-frontend"]
+	path = uniorien-frontend
+	url = https://github.com/NgnTienDat/uniorien-frontend.git
+[submodule "uniorien-ai"]
+	path = uniorien-ai
+	url = https://github.com/NgnTienDat/uniorien-ai.git
