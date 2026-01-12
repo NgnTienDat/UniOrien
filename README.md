@@ -161,7 +161,7 @@ Intent Router (Rule-based classification)
 |-------|--------------|
 | **Frontend** | Next.js 15, React 19, TypeScript, TailwindCSS, Radix UI, TanStack Query |
 | **Backend** | Spring Boot 3.5, Java 21, Spring Data JPA, Spring Security (OAuth2/JWT) |
-| **AI Service** | FastAPI, LangChain, ChromaDB, SentenceTransformers, Gemini 2.5 Flash |
+| **AI Service** | FastAPI, LangChain, ChromaDB, SentenceTransformers, gpt-4o-mini |
 | **Databases** | PostgreSQL (relational), ChromaDB (vector), Redis (cache/rate-limit) |
 | **DevOps** | Docker, Docker Compose |
 | **Data Collection** | Selenium WebDriver |
