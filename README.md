@@ -31,6 +31,7 @@ Vietnamese students face critical challenges during university selection:
 ---
 
 ## 🏗️ System Architecture
+<img width="1689" height="636" alt="image" src="https://github.com/user-attachments/assets/16d1f4d6-3714-4211-b89d-cd462841b72d" />
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────┐
