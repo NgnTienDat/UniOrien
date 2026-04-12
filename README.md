@@ -206,7 +206,7 @@ uniorien-source/
 **Personal Portfolio Project**
 
 This project demonstrates full-stack development capabilities including:
-- Microservice architecture design
+- distributed architecture design
 - AI/ML integration (RAG, LLM orchestration)
 - Modern frontend development
 - Enterprise backend patterns
